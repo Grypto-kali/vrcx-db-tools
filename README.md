@@ -107,8 +107,4 @@ Settings, login cookies, the current friend list and the activity statistics cac
 - Rows with an empty id (VRCX itself sometimes stores a few) cannot be matched, so only the first database's copies are kept.
 - If VRCX's avatar auto-cleanup is on, it deletes older avatar history from the merged database the next time it runs.
 
----
 
-## Do not commit your database
-
-`VRCX.sqlite3` contains your saved login data and cookies, as well as your friends' activity. Never upload it to GitHub. The included `.gitignore` keeps database files out of the repository.
